@@ -29,3 +29,6 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# This device only; public installers collect their own drive choices.
+.storage/device.json

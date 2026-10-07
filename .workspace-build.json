@@ -1,0 +1,43 @@
+{
+  "id": "grudgegit/grudge-warlords-game",
+  "repository": "Grudge-Warlords/grudge-warlords-game",
+  "group": "grudgegit",
+  "name": "grudge-warlords-game",
+  "source": "C:\\grudgegit\\grudge-warlords-game",
+  "buildRoot": "D:\\grudgegit\\grudge-warlords-game",
+  "outputRoot": "E:\\grudgegit\\grudge-warlords-game",
+  "components": [
+    {
+      "id": "web",
+      "label": "web",
+      "relative": ".",
+      "output": "web",
+      "kind": "web",
+      "buildScript": "build",
+      "launchScript": null,
+      "installer": false,
+      "requires": [
+        "Node.js and project package manager"
+      ],
+      "notes": [],
+      "launchOptionOnBuildCompletion": true
+    }
+  ],
+  "packages": {
+    ".": {
+      "scripts": {
+        "dev": "vite",
+        "build": "tsc -b && vite build",
+        "lint": "eslint .",
+        "preview": "vite preview"
+      },
+      "packageManager": null,
+      "name": "grudge-warlords-game"
+    }
+  },
+  "nativeEntries": [],
+  "preexistingTrackedChanges": [],
+  "releaseOnly": false,
+  "storageProfile": ".storage/profile.json",
+  "storageDevice": ".storage/device.json"
+}
